@@ -1,5 +1,5 @@
 ###Dale:
-* create add to card page in customer
+* create add to cart page in customer
  * create a new folder with CRUD
 
 ###Robert:
