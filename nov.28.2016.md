@@ -1,7 +1,11 @@
 ###Dale:
 * create add to card page in customer
+ * create a new folder with CRUD
 
 ###Robert:
+* design the app template
+* after dale the folder, design the main page with add to card
 
 
 ###JL:
+* keep designing all the html view of dale's add to card
