@@ -4,7 +4,7 @@
 
 ###Robert:
 * design the app template
-* after dale the folder, design the main page with add to cart
+* after dale creates the folder, design the main page with add to cart
 
 
 ###JL:
