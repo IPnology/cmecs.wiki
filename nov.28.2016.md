@@ -4,8 +4,8 @@
 
 ###Robert:
 * design the app template
-* after dale the folder, design the main page with add to card
+* after dale the folder, design the main page with add to cart
 
 
 ###JL:
-* keep designing all the html view of dale's add to card
+* keep designing all the html view of dale's add to cart
